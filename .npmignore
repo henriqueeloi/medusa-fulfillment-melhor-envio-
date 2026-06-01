@@ -1,0 +1,11 @@
+# Código fonte (apenas dist/ é publicado)
+*.ts
+tsconfig*.json
+
+# Docs internas
+ROADMAP.md
+
+# Dev
+node_modules/
+*.test.js
+*.spec.js

@@ -1,0 +1,32 @@
+{
+  "name": "medusa-fulfillment-melhor-envio",
+  "version": "0.1.0",
+  "description": "Melhor Envio fulfillment provider for Medusa v2 — cálculo de frete brasileiro no checkout",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsc -p tsconfig.build.json --watch"
+  },
+  "keywords": [
+    "medusa",
+    "medusajs",
+    "fulfillment",
+    "melhor-envio",
+    "shipping",
+    "frete",
+    "brazil",
+    "brasil"
+  ],
+  "peerDependencies": {
+    "@medusajs/framework": ">=2.0.0"
+  },
+  "devDependencies": {
+    "@medusajs/framework": "2.15.2",
+    "typescript": "^5.6.2"
+  }
+}
